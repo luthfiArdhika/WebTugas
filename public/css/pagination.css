@@ -1,0 +1,58 @@
+/* public/css/pagination.css */
+.pagination-section {
+    padding: 40px 50px;
+    background: #fdfdfd; /* Latar belakang sama seperti list di atasnya */
+    border-top: 1px solid #eee; /* Garis pemisah tipis */
+    text-align: center;
+}
+
+.pagination-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; /* Jarak antar bulatan */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pagination-dots .dot {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #f0f0f0; /* Warna bulatan non-aktif */
+    color: #aaa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pagination-dots .dot:hover {
+    background: #e0e0e0;
+    color: #777;
+}
+
+/* Bulatan yang aktif */
+.pagination-dots .dot.active {
+    /* Gradien ungu-biru dari navbar */
+    background: linear-gradient(90deg, #5b2c98, #2764b1);
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+/* Tombol panah */
+.pagination-dots .dot.arrow {
+    background: transparent;
+    color: #ccc;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.pagination-dots .dot.arrow:hover {
+    background: transparent;
+    color: #888;
+}

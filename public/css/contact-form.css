@@ -1,0 +1,184 @@
+/* public/css/contact-form.css */
+.contact-form-section {
+    padding: 80px 50px;
+    background: #ffffff;
+}
+
+.contact-form-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.contact-form-container h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 40px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.form-group.full-width {
+    grid-column: span 2;
+}
+
+/* --- Container untuk Tombol dan reCAPTCHA --- */
+.form-footer {
+    grid-column: span 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+/* --- Placeholder untuk reCAPTCHA (JIKA MASIH ADA, BISA DIHAPUS) --- */
+.recaptcha-placeholder {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    background: #f9f9f9;
+    border: 1px solid #d3d3d3;
+    border-radius: 4px;
+}
+
+.recaptcha-placeholder .checkbox-placeholder {
+    width: 28px;
+    height: 28px;
+    border: 2px solid #c1c1c1;
+    background: white;
+    border-radius: 2px;
+}
+
+.recaptcha-placeholder .label {
+    font-size: 14px;
+    color: #333;
+}
+
+
+.btn-kirim {
+    background: white;
+    border: 2px solid transparent;
+    background-image: 
+        linear-gradient(white, white), 
+        linear-gradient(90deg, #5b2c98, #2764b1);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+        
+    padding: 14px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-form-section {
+        padding: 60px 30px; /* Padding lebih kecil di HP */
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full-width,
+    .form-footer {
+        grid-column: span 1;
+    }
+
+    .form-footer {
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+    }
+
+    /* Tambahkan ini untuk mengatur jarak "Lokasi Kami" di HP */
+    .location-list-container {
+        padding-top: 40px;
+        margin-top: 60px;
+    }
+}
+
+
+.btn-kirim span {
+    background: linear-gradient(90deg, #5b2c98, #2764b1);
+    -webkit-background-clip: text; /* -webkit- duluan */
+    background-clip: text;         /* standar belakangan */
+    color: transparent;
+    transition: 0.3s;
+}
+
+.location-list-container {
+    max-width: 100%; /* Lebar penuh di dalam kontainer form */
+    margin: 80px auto 0 auto; /* Jarak atas dari form */
+    padding-top: 60px;
+    border-top: 1px solid #eee; /* Garis pemisah */
+    text-align: left;
+}
+
+.location-list-container h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 40px;
+    padding-bottom: 15px;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.location-item {
+    margin-bottom: 30px;
+}
+
+.location-item h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #444;
+    margin: 0 0 10px 0;
+}
+
+.location-item p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+    margin: 0 0 5px 0;
+}

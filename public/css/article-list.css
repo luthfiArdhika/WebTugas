@@ -1,0 +1,71 @@
+/* public/css/article-list.css */
+.article-list-section {
+    padding: 80px 50px;
+    background: #fdfdfd; /* Sedikit off-white */
+}
+
+.article-list-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.article-list-grid {
+    display: grid;
+    /* Kita buat 2 kolom seperti di gambar */
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px;
+}
+
+.article-list-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.article-list-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.article-list-card img {
+    width: 100%;
+    height: 220px; 
+    object-fit: cover;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.article-list-content {
+    padding: 20px 25px;
+    flex-grow: 1;
+}
+
+.article-list-content h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.article-list-content p.date {
+    font-size: 13px;
+    color: #777;
+    margin: 0;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .article-list-grid {
+        grid-template-columns: 1fr; /* 1 kolom di HP */
+    }
+    .article-list-section {
+        padding: 60px 30px;
+    }
+}

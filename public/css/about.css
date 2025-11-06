@@ -1,0 +1,28 @@
+.about-section {
+    padding: 80px 50px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.about-section p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.divider {
+    width: 80%;
+    height: 1px;
+    background: #ddd;
+    margin: 0 auto;
+}
